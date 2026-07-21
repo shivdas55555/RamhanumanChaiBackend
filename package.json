@@ -1,0 +1,16 @@
+{
+  "name": "utube_backend",
+  "version": "1.0.0",
+  "description": "jay shree ram",
+  "keywords": [
+    "javascripty",
+    "ramhanuman"
+  ],
+  "license": "ISC",
+  "author": "ramhanuman",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
